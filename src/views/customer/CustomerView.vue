@@ -1,0 +1,1 @@
+<template><el-card><template #header>客户管理</template><p>客户管理页面骨架预留。</p></el-card></template>

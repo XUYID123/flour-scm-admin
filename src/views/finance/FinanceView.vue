@@ -1,0 +1,1 @@
+<template><el-card><template #header>账款管理</template><p>账款管理页面骨架预留。</p></el-card></template>

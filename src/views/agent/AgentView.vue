@@ -1,0 +1,1 @@
+<template><el-card><template #header>智能分析</template><p>AI 智能分析页面骨架预留。</p></el-card></template>

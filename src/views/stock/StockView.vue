@@ -1,0 +1,1 @@
+<template><el-card><template #header>库存管理</template><p>库存管理页面骨架预留。</p></el-card></template>

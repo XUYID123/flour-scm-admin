@@ -1,0 +1,1 @@
+<template><el-card><template #header>订单管理</template><p>订单管理页面骨架预留。</p></el-card></template>
